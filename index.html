@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Medical Clinic - Quality Healthcare</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body>
+    <!-- Emergency Banner -->
+    <div class="emergency-banner">
+        <span class="emergency-item">
+            <strong>Emergency:</strong> Call 911
+        </span>
+        <span class="clinic-contact">
+            Clinic: (555) 123-4567
+        </span>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>City Medical</h1>
+                <span class="tagline">Quality Healthcare</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#doctors">Our Doctors</a></li>
+                    <li><a href="#appointments">Book Appointment</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-list">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#doctors">Our Doctors</a></li>
+            <li><a href="#appointments">Book Appointment</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Your Health Is Our Priority</h2>
+            <p>Comprehensive medical care with a personal touch. Our experienced team is here to serve you and your family.</p>
+            <a href="#appointments" class="btn btn-primary">Book Appointment</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🏥</div>
+                    <h3>General Medicine</h3>
+                    <p>Comprehensive primary care for adults including check-ups, preventive care, and treatment of common illnesses.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">❤️</div>
+                    <h3>Cardiology</h3>
+                    <p>Heart health assessments, ECG testing, and management of cardiovascular conditions by certified cardiologists.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👶</div>
+                    <h3>Pediatrics</h3>
+                    <p>Specialized healthcare for infants, children, and adolescents including vaccinations and developmental monitoring.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🩺</div>
+                    <h3>Diagnostic Imaging</h3>
+                    <p>State-of-the-art X-ray, ultrasound, and laboratory services for accurate diagnosis and treatment planning.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="section doctors">
+        <div class="container">
+            <h2 class="section-title">Meet Our Doctors</h2>
+            <div class="doctors-grid">
+                <div class="doctor-card">
+                    <div class="doctor-photo">DR</div>
+                    <h3>Dr. Sarah Johnson</h3>
+                    <span class="specialty">General Medicine</span>
+                    <p class="credentials">MD, 15 years experience</p>
+                </div>
+                <div class="doctor-card">
+                    <div class="doctor-photo">DR</div>
+                    <h3>Dr. Michael Chen</h3>
+                    <span class="specialty">Cardiology</span>
+                    <p class="credentials">MD, FACC, 20 years experience</p>
+                </div>
+                <div class="doctor-card">
+                    <div class="doctor-photo">DR</div>
+                    <h3>Dr. Emily Rodriguez</h3>
+                    <span class="specialty">Pediatrics</span>
+                    <p class="credentials">MD, FAAP, 12 years experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section id="appointments" class="section appointment">
+        <div class="container">
+            <h2 class="section-title">Book an Appointment</h2>
+            <form class="appointment-form" id="appointmentForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="patient-name">Full Name *</label>
+                        <input type="text" id="patient-name" name="patient-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="patient-email">Email *</label>
+                        <input type="email" id="patient-email" name="patient-email" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="patient-phone">Phone Number *</label>
+                        <input type="tel" id="patient-phone" name="patient-phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="appointment-date">Preferred Date *</label>
+                        <input type="date" id="appointment-date" name="appointment-date" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="department">Department</label>
+                    <select id="department" name="department">
+                        <option value="">Select a department</option>
+                        <option value="general">General Medicine</option>
+                        <option value="cardiology">Cardiology</option>
+                        <option value="dermatology">Dermatology</option>
+                        <option value="pediatrics">Pediatrics</option>
+                        <option value="diagnostics">Diagnostic Imaging</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="notes">Additional Notes</label>
+                    <textarea id="notes" name="notes" rows="4" placeholder="Please describe your symptoms or reason for visit"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Request Appointment</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>Address</h4>
+                        <p>123 Medical Center Drive<br>Healthcare City, HC 12345</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Phone</h4>
+                        <p>(555) 123-4567</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <p>info@citymedical.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Hours</h4>
+                        <p>Mon-Fri: 8:00 AM - 6:00 PM<br>Sat: 9:00 AM - 1:00 PM</p>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <p>Map</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>City Medical</h3>
+                    <p>Providing quality healthcare to our community since 1990.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#doctors">Our Doctors</a></li>
+                        <li><a href="#appointments">Book Appointment</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">HIPAA Notice</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 City Medical Clinic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie Consent -->
+    <div class="cookie-banner" id="cookieBanner">
+        <p>We use cookies to improve your experience. By using our site, you agree to our <a href="#">Privacy Policy</a>.</p>
+        <button class="btn btn-small" id="acceptCookies">Accept</button>
+    </div>
+
+    <script src="src/js/main.js"></script>
+</body>
+</html>

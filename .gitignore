@@ -1,0 +1,4 @@
+.worker_pid
+logs/
+results/
+tasks/
